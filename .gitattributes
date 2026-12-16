@@ -1,0 +1,2 @@
+# Store and check out every file byte-for-byte: the build is verified to be reproducible from these exact bytes.
+* -text
